@@ -124,8 +124,7 @@ ORDER BY order_month;
 
 設問17
 SELECT
-  p.id,
-  p.name
+  p.product_name
 FROM products p
 LEFT JOIN order_items oi
   ON p.id = oi.product_id
@@ -161,7 +160,8 @@ INSERT INTO users (name, age, gender, created_at)
 VALUES ('中村愛', 25, 'female', '2025-06-01');
 
 設問22
-INSERT INTO products (name, price) VALUES ('エアコン', 60000);
+INSERT INTO products (product_name, price) 
+VALUES ('エアコン', 60000);
 
 設問23
 INSERT INTO orders (id, user_id, order_date)
